@@ -9,3 +9,27 @@ Shared calendar for couples that finds free time and suggests plans; shift-worke
 - Tag every TestFlight build.
 - Claude may merge to main and deploy.
 - Every merge must have passing builds/tests first, and every TestFlight or App Store build gets a git tag so any release can be rolled back.
+
+### Anti-AI look — nothing may look AI-generated
+
+Core rule: no part of the app or site may look AI-generated. It must look like a person made it — high level, natural, professional. Benchmark: UWorld-style plain surfaces, real content, no decoration for decoration's sake. If someone landing on a screen would think "an AI made this", it fails and gets remade.
+
+Look 1 — Unslop (restraint; AI design is everything shouting at once, so calm the system down):
+- One font family per surface, with a strict size hierarchy — big titles, medium names, small body. Nothing competes.
+- No divider lines. Spacing and soft gradient fades separate sections, never hard borders.
+- Plain, neutral background. Colour is rationed to only what matters: the main action, links, one progress indicator per row.
+- Small quiet signals — one small dot instead of loud numbered badges.
+- Controls are pale and glassy, never big solid blocks of colour.
+- Real photos — never coloured circles with initials.
+- No sparkles, no "AI" banners, no purple gradients, no gimmicky banners, no made-up logos.
+- Calm, left-aligned headings.
+- If a screen looks generated, remove emphasis — never add more stuff to fix it.
+- Images must be licensed or credited; alt text on every image.
+
+Look 2 — Stageshow (for product visuals: hero shots, feature cards, demos, App Store screenshots):
+- Install before any design/visual work: `npx skills add benjitaylor/skills --skill stageshow` (works in Claude Code, Antigravity, Codex).
+- Every visual must read as the real product — real words, real content, real counts from the actual app.
+- One focal point, hard crops, nothing floaty or fake-looking.
+- Simplify the words, not the context: 3–7 real strings is the usual budget; filler belongs at the edges, never where the eye lands.
+- No fabricated testimonials, user stats, or social proof — ever.
+- No stock AI imagery or made-up logos: no sparkles, no purple, no letter in a coloured square.
