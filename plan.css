@@ -1,0 +1,27 @@
+:root { color-scheme: light dark; --page: #E3EEFF; --card: #fff; --ink: #14161F; --soft: #5A6072; --field: #EEF1F7; --main: #14161F; --on-main: #fff; }
+@media (prefers-color-scheme: dark) { :root { --page: #0B0E14; --card: #1C1F27; --ink: #fff; --soft: #A9B0C0; --field: #2A2E39; --main: #fff; --on-main: #14161F; } }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { min-height: 100svh; display: grid; place-items: center; padding: 20px 16px; background: var(--page); color: var(--ink); font: 600 17px/1.35 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+main { width: 100%; max-width: 420px; background: var(--card); border-radius: 36px; overflow: hidden; }
+.stage { height: 220px; display: flex; justify-content: center; align-items: flex-end; padding-bottom: 6px; background: var(--tint, #B3D6FF); }
+.stage img { width: 222px; aspect-ratio: 174 / 169; }
+.stage.two img { width: 196px; margin: 0 -13px; }
+.stage.hop img { animation: hop .55s cubic-bezier(.3, .7, .4, 1.2); }
+.stage.hop img + img { animation-delay: .09s; }
+@keyframes hop { 0%, 100% { transform: none; } 45% { transform: translateY(-22px) scale(.98, 1.03); } 85% { transform: scale(1.04, .96); } }
+@media (prefers-reduced-motion: reduce) { .stage img { animation: none !important; } }
+.words { padding: 24px 24px 0; }
+h1 { font-size: 30px; font-weight: 800; line-height: 1.12; overflow-wrap: anywhere; margin: 2px 0 6px; }
+#who, #when { color: var(--soft); }
+form, #done, #back { display: grid; gap: 10px; padding: 22px 24px 0; }
+label { font-weight: 700; }
+input { font: inherit; font-size: 18px; color: inherit; background: var(--field); border: 0; border-radius: 18px; height: 54px; padding: 0 18px; width: 100%; }
+input.missing { outline: 3px solid var(--ink); }
+button, a.main { font: inherit; font-size: 18px; font-weight: 700; color: inherit; border: 0; border-radius: 28px; min-height: 56px; padding: 10px 20px; cursor: pointer; display: grid; place-items: center; text-align: center; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+button:active, a.main:active { transform: scale(.97); }
+:focus-visible { outline: 3px solid #3D7BFF; outline-offset: 2px; }
+.main { background: var(--main); color: var(--on-main) !important; }
+.quiet { background: var(--field); }
+.link { background: none; min-height: 44px; font-size: 16px; color: var(--soft); }
+.note { padding: 18px 24px 26px; font-size: 14px; color: var(--soft); }

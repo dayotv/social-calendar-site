@@ -2,6 +2,12 @@
 
 Shared calendar for couples that finds free time and suggests plans; shift-worker friendly.
 
+## The invitation page
+
+`plan.html` (with `plan.js`, `plan.css`) is what someone without the app sees when they are invited with a link. There is no server: the plan is in the address after the `#`, which browsers never send, and the answer goes back as a link in the guest's own message. The Content-Security-Policy lets the page load only its own files, so it cannot send anything. The app's side is `App/SchedulingCore/.../GuestLink.swift` in social-calendar-ios; a change to what is in the link must fit both.
+
+`creatures/` holds the app's own creatures: kind (0 to 7), colour (0 to 7) and mood. They were drawn by the app's code.
+
 ## Rules
 
 - No secrets or API keys in the repo.

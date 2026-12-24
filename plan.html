@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E3EEFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="You're invited">
+<meta property="og:description" content="Say yes or no. No app needed.">
+<meta property="og:image" content="https://dayotv.github.io/social-calendar-site/invite.png">
+<title>You're invited</title>
+<link rel="stylesheet" href="plan.css">
+</head>
+<body>
+<main id="card" hidden>
+<div class="stage" id="stage"><img id="host" alt=""><img id="guest" alt="" hidden></div>
+<div class="words" aria-live="polite">
+<p id="who"></p>
+<h1 id="title"></h1>
+<p id="when"></p>
+</div>
+<form id="ask">
+<label for="name">Your name</label>
+<input id="name" maxlength="20" autocomplete="given-name" autocapitalize="words" enterkeyhint="done">
+<button class="main" id="yes">I can come</button>
+<button class="quiet" id="no" type="button">I can't come</button>
+</form>
+<div id="done" hidden>
+<button class="main" id="send"></button>
+<button class="quiet" id="calendar">Add to my calendar</button>
+<button class="link" id="again">Change my answer</button>
+</div>
+<div id="back" hidden>
+<a class="main" id="open">Open in the app</a>
+</div>
+<p class="note" id="note"></p>
+</main>
+<noscript><p class="note">This invitation is read by your own browser, so it needs JavaScript.</p></noscript>
+<script src="plan.js"></script>
+</body>
+</html>
