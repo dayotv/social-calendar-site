@@ -1,4 +1,4 @@
-# ADD A
+# Add a
 
 Shared calendar for couples that finds free time and suggests plans; shift-worker friendly.
 
