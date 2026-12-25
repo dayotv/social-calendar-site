@@ -1,6 +1,6 @@
 # Add a
 
-Shared calendar for couples that finds free time and suggests plans; shift-worker friendly.
+Shared calendar for friends, couples or just yourself that finds free time and suggests plans; shift-worker friendly.
 
 ## The invitation page
 
