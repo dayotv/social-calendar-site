@@ -8,6 +8,12 @@ Shared calendar for friends, couples or just yourself that finds free time and s
 
 `creatures/` holds the app's own creatures: kind (0 to 7), colour (0 to 7) and mood. They were drawn by the app's code.
 
+## Question cards
+
+`ask.html` (with `ask.js`, `ask.css` over `plan.css`) is where someone without the app answers a question card that was texted to them. As with the invitation, everything is after the `#` and the answer goes back in the person's own message. `#q=` is a question; `#a=` is the answer coming back, which can open the app (`adda://card?a=`). The app builds and reads the same links, so a change to their fields must fit both. `ask.png` is the link's preview picture.
+
+`card.html` and `board.html` (with `message.js`) are where the app's Messages cards and games land on something that cannot open them. They only say what it is.
+
 ## Rules
 
 - No secrets or API keys in the repo.
