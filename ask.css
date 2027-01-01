@@ -1,0 +1,39 @@
+/* On top of plan.css. */
+h1 { text-wrap: balance; }
+h1:focus { outline: none; }
+h1.long { font-size: 22px !important; line-height: 1.25; }
+.words { text-align: center; }
+#who { font-size: 16px; }
+#prompt { font-size: 20px; font-weight: 700; line-height: 1.28; overflow-wrap: anywhere; white-space: pre-line; margin-top: 4px; }
+#prompt:empty, #who:empty { display: none; }
+form, #done, #back, #result { grid-template-columns: minmax(0, 1fr); }
+#typed, #named { display: grid; gap: 6px; }
+#own { padding: 6px 0 0; }
+textarea { font: inherit; font-size: 18px; color: inherit; background: var(--field); border: 0; border-radius: 18px; padding: 14px 18px; width: 100%; resize: vertical; }
+textarea.missing { outline: 3px solid var(--ink); }
+.choices { display: grid; gap: 10px; }
+.choices:empty { display: none; }
+#result { padding: 18px 24px 0; }
+.choice { min-height: 96px; border: 3px solid transparent; border-radius: 24px; padding: 14px 16px; display: grid; place-items: center; text-align: center; font-size: 20px; font-weight: 800; line-height: 1.22; color: #14161F; overflow-wrap: anywhere; white-space: pre-line; min-width: 0; }
+button.choice { font-size: 20px; font-weight: 800; color: #14161F; border-radius: 24px; min-height: 96px; }
+.choice.on { border-color: var(--ink); }
+.c0 { background: #CBD3FB; }
+.c1 { background: #FBE29A; }
+.c2 { background: #C3ECDA; }
+.c3 { background: #FFD0E2; }
+.whose { text-align: center; font-weight: 700; margin-bottom: -4px; overflow-wrap: anywhere; }
+.lock { display: flex; justify-content: center; align-items: flex-start; gap: 7px; font-size: 14.5px; color: var(--soft); text-align: center; margin-top: 2px; }
+.lock svg { flex: none; margin-top: 2px; }
+#send { display: flex; justify-content: center; align-items: center; gap: 10px; }
+#send svg { flex: none; }
+#done button, #back a { min-width: 0; overflow-wrap: anywhere; }
+.note:empty { padding: 13px; }
+.stage.two img { width: min(196px, 55%); margin: 0 -3%; }
+@media (max-width: 360px) {
+  .words { padding: 20px 18px 0; }
+  form, #done, #back, #result { padding-left: 18px; padding-right: 18px; }
+  #own { padding-left: 0; padding-right: 0; }
+  h1 { font-size: 27px; }
+}
+@media (prefers-reduced-motion: reduce) { button:active, a.main:active { transform: none; } }
+.note.message { text-align: center; font-size: 16px; padding-top: 6px; }
