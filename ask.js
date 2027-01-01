@@ -85,7 +85,7 @@ function pair(c, name, mood) {
 function reveal(c, mine, theirs, other, asker) {
   const codes = codesFor(c), verb = codes ? 'picked' : 'said';
   const colour = (value, fallback) => codes ? Math.max(codes.indexOf(value), 0) : fallback;
-  const both = mine !== undefined && theirs !== undefined, same = both && mine.trim() === theirs.trim();
+  const both = mine !== undefined && theirs !== undefined, same = both && mine.trim().toLowerCase() === theirs.trim().toLowerCase();
   const [title, prompt] = heading(c);
   const top = both && c.s === 'knowMe' ? (same ? (asker ? `${other} knows you` : `You know ${c.f.trim() || 'them'}`) : 'Not this time') : same ? `You both ${verb}` : title;
   const out = [];
